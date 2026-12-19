@@ -38,20 +38,20 @@
     "ci:full": "npm run ci && npm run build && npm run verify:offline && npm run e2e"
   },
   "dependencies": {
-    "next": "^15.5.29",
+    "next": "^15.5.31",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^15.5.29",
-    "prettier": "^3.10.1",
-    "tsx": "^4.23.15",
+    "eslint-config-next": "^15.5.31",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.1"
   },
